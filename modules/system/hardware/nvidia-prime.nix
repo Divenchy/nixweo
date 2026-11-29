@@ -48,7 +48,8 @@
           modesetting.enable = true;
           powerManagement.enable = true;
           powerManagement.finegrained = true;
-          open = false;
+          # Open kernel modules: NVIDIA's recommended driver for Turing+; tried to get RTD3 (dGPU power-off) working.
+          open = true;
           nvidiaSettings = true;
 
           prime =

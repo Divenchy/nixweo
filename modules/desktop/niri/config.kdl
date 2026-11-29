@@ -26,9 +26,6 @@ output "eDP-1" {
 // Env vars (hyprland.lua); cursor theme goes through niri's cursor block.
 environment {
     NIXOS_OZONE_WL "1"
-    LIBVA_DRIVER_NAME "nvidia"
-    __GLX_VENDOR_LIBRARY_NAME "nvidia"
-    NVD_BACKEND "direct"
     YDOTOOL_SOCKET "/run/ydotool/socket"
 }
 
@@ -254,4 +251,6 @@ binds {
 
 debug {
     honor-xdg-activation-with-invalid-serial
+    // Render on the AMD iGPU (eDP-1 is wired to it) so the NVIDIA dGPU can sleep; use nvidia-offload for games.
+    render-drm-device "/dev/dri/by-path/pci-0000:65:00.0-render"
 }
