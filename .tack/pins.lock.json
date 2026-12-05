@@ -153,9 +153,9 @@
     "type": "github",
     "owner": "Divenchy",
     "repo": "weomacs",
-    "rev": "9bf740193b49f6bc271d4933246b4358753006ca",
-    "narHash": "sha256-T9oijrcrLTCbEh4VBZDeLHmT53fJiruBMdkjKGDdvUc=",
-    "lastModified": 1796508554,
+    "rev": "f64e74813b566052514b42897600ca47f0960f22",
+    "narHash": "sha256-EEak5xTuCLVUda7TvCmZslSTv+57LTlSnmRrdb/33+s=",
+    "lastModified": 1796514045,
     "public": true
   },
   "zen-browser": {

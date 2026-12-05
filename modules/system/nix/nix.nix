@@ -17,9 +17,12 @@
         min-free = 20 * 1024 * 1024 * 1024; # start GC when under 20 GB free
         max-free = 50 * 1024 * 1024 * 1024;
         auto-optimise-store = true;
-        # Binary cache for wimpysworld flakes (sidra).
-        extra-substituters = ["https://nix.wimpys.world"];
-        extra-trusted-public-keys = ["nix.wimpys.world-1:fphFHD2f+iEG5G81lFRgU84MB6N9ScHGFvB6D64tLmo="];
+        # Binary cache for wimpysworld flakes (sidra) and nix-cuda.
+        extra-substituters = ["https://nix.wimpys.world" "https://cache.nixos-cuda.org"];
+        extra-trusted-public-keys = [
+          "nix.wimpys.world-1:fphFHD2f+iEG5G81lFRgU84MB6N9ScHGFvB6D64tLmo="
+          "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
+        ];
       };
       # Opinionated: disable channels
       channel.enable = false;
