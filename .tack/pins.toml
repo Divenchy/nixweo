@@ -115,6 +115,7 @@ url = "github:danth/stylix"
 url = "github:Divenchy/weomacs"
 
 [inputs.weomacs-flake.follows]
+corfu = "corfu"
 home-manager = "home-manager"
 nixpkgs = "nixpkgs"
 
@@ -139,3 +140,7 @@ nixpkgs = "nixpkgs"
 
 [inputs.tack]
 url = "github:manic-systems/tack"
+
+[inputs.corfu]
+url = "github:minad/corfu?rev=9c2bf9add6c182ae524eb378d0d0f45ecc805eef"
+type = "fetch"

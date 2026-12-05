@@ -1,6 +1,7 @@
 {
   "$declared": {
     "android-nixpkgs": "github:tadfisher/android-nixpkgs",
+    "corfu": "github:minad/corfu?rev=9c2bf9add6c182ae524eb378d0d0f45ecc805eef",
     "flake-parts": "github:hercules-ci/flake-parts",
     "home-manager": "github:nix-community/home-manager/",
     "hyprland": "github:hyprwm/Hyprland",
@@ -25,6 +26,19 @@
     "rev": "fa2fd0f7ed3a01a55d028038ec2fcab2fb69e952",
     "narHash": "sha256-nRsm1Z9h1FKNYa8gaDCRTOcTKcSVGRtndj91RsNlUIM=",
     "lastModified": 1795833124,
+    "public": true
+  },
+  "corfu": {
+    "type": "github",
+    "owner": "minad",
+    "repo": "corfu",
+    "rev": "9c2bf9add6c182ae524eb378d0d0f45ecc805eef",
+    "narHash": "sha256-B7BvWyZG//pGZ7Z57ekrGdBdy37+P0eJRWURmlppMxM=",
+    "lastModified": 1792000281,
+    "archive": {
+      "hash": "sha256-vv9X6qvamB+CPGz4XX7XzXrpx/VQuRd31KM/7DRZLos=",
+      "outHash": "sha256-gwJj8MhTZo9XbVyZNlBXpyJDLZr1DGDu5d+USjR/0GU="
+    },
     "public": true
   },
   "flake-parts": {
@@ -139,9 +153,9 @@
     "type": "github",
     "owner": "Divenchy",
     "repo": "weomacs",
-    "rev": "d1d3a41c6aa38b81ec84fe25d9eb0bfd2394e02a",
-    "narHash": "sha256-p+55Df1igEzpxHalMtA6OCHL1hOxJCdeugVXCmTggrI=",
-    "lastModified": 1796356124,
+    "rev": "9bf740193b49f6bc271d4933246b4358753006ca",
+    "narHash": "sha256-T9oijrcrLTCbEh4VBZDeLHmT53fJiruBMdkjKGDdvUc=",
+    "lastModified": 1796508554,
     "public": true
   },
   "zen-browser": {

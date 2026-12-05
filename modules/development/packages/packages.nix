@@ -75,10 +75,11 @@
         jdk25
 
         # .NET
-        (with dotnetCorePackages; combinePackages [
-          sdk_11_0
-          sdk_10_0
-        ])
+        (with dotnetCorePackages;
+          combinePackages [
+            sdk_11_0
+            sdk_10_0
+          ])
         netcoredbg
 
         # C / ASM
@@ -107,10 +108,10 @@
         beamPackages.elixir
 
         # Other
-        go      
+        go
         cargo
         rustc
-        rust-analyzer      
+        rust-analyzer
         nodejs_26
         uv
         sbcl
@@ -121,6 +122,8 @@
             matplotlib
             pandas
           ]))
+        # for silly node things
+        bun
       ]
       # Upstream only ships an x86_64-linux binary
       ++ lib.optional (cfg.langs.enable && pkgs.stdenv.hostPlatform.isx86_64)
