@@ -20,6 +20,7 @@ in {
       claude-code
       emacs
       fonts
+      man
     ];
 
     home.username = "nixweosl";

@@ -34,6 +34,7 @@ in {
       git
       direnv
       fonts
+      man
       desktop
     ];
 
