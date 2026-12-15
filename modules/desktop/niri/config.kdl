@@ -4,6 +4,11 @@
 
 input {
     keyboard {
+        // Explicit layout stops niri inheriting localed's NixOS default "terminate:ctrl_alt_bksp",
+        // which swallowed C-M-<backspace> before Emacs saw it.
+        xkb {
+            layout "us"
+        }
         numlock
     }
 
@@ -11,16 +16,23 @@ input {
         tap
         natural-scroll
     }
+
+    // Cursor follows keyboard focus across monitors, so Mod+Comma isn't undone by the next click.
+    warp-mouse-to-focus
 }
 
-// Monitors (hyprland.lua). Unset positions are placed automatically.
+// Monitors (hyprland.lua). Laptop left, external right; positions are logical px (eDP-1 3840/2 = 1920 wide).
+// BenQ RD280UG; HDMI defaults to 49.981 Hz, so pin 120 Hz.
 output "HDMI-A-1" {
-    scale 1
+    mode "3840x2560@119.991"
+    scale 1.5
+    position x=1920 y=0
 }
 
 output "eDP-1" {
     mode "3840x2400@60.000"
     scale 2
+    position x=0 y=0
 }
 
 // Env vars (hyprland.lua); cursor theme goes through niri's cursor block.
@@ -75,6 +87,10 @@ spawn-at-startup "noctalia"
 spawn-sh-at-startup "sleep 1 && niri msg action focus-workspace 2"
 
 prefer-no-csd
+
+hotkey-overlay {
+    skip-at-startup
+}
 
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
@@ -245,8 +261,8 @@ binds {
     Print { screenshot; }
     // Escape hatch (niri default was Mod+Escape, now suspend).
     Mod+Shift+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    // Ctrl+Alt+Delete (niri default) dropped: Emacs uses C-M-<delete>. Only Mod binds here; Emacs has no s- binds.
     Mod+Shift+E { quit; }
-    Ctrl+Alt+Delete { quit; }
 }
 
 debug {
